@@ -1,8 +1,8 @@
-# React + TypeScript + Vite + tailwind
+# React + TypeScript + Vite + Tailwind
 
 ## How to Run
 1. Clone the repository:
-    git clone 
+    git clone https://github.com/safuraalipour/cocktail-recipes-project.git
 2. Navigate to the project folder
    cd cocktail-project
 3. Install dependencies:
