@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",          
+    "lib": ["DOM", "ESNext"],   
+    "module": "ESNext",  
+    "esModuleInterop": true,
+    "moduleResolution": "node",  
+    "types": ["react", "react-dom"]
+  },
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
